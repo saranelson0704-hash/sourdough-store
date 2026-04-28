@@ -76,9 +76,18 @@
                 <input type="date" id="delivery-date" name="delivery-date" required>
             </div>
             <div class="schedule-block">
-                <label for="delivery-time">Select Time (After 12:00 PM):</label>
-                <input type="time" id="delivery-time" name="delivery-time" min="12:00" required>
-            </div>
+    <label for="delivery-time">Select Time (After 12:00 PM):</label>
+    <select id="delivery-time" name="delivery-time" required>
+        <option value="" disabled selected>Choose a delivery window</option>
+        <option value="12:00">12:00 PM</option>
+        <option value="13:00">1:00 PM</option>
+        <option value="14:00">2:00 PM</option>
+        <option value="15:00">3:00 PM</option>
+        <option value="16:00">4:00 PM</option>
+        <option value="17:00">5:00 PM</option>
+        <option value="18:00">6:00 PM</option>
+    </select>
+</div>
         </section>
 
         <button id="submit-order" onclick="processOrder()">Confirm Order</button>

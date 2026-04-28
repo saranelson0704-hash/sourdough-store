@@ -21,6 +21,8 @@ document.addEventListener('DOMContentLoaded', () => {
 async function processOrder() {
     console.log("Button clicked! Starting processOrder..."); // Log 1
 
+    const deliveryDate = document.getElementById('delivery-date').value;
+    const deliveryTime = document.getElementById('delivery-time').value;
     const customerName = document.getElementById('customer-name').value;
     const customerPhone = document.getElementById('customer-phone').value;
     const address = document.getElementById('delivery-address').value;
@@ -30,6 +32,11 @@ async function processOrder() {
     const quantity = document.getElementById('quantity').value;
 
     console.log("Form values captured:", { customerName, deliveryDate, deliveryTime }); // Log 2
+
+if (!deliveryDate || !deliveryTime) {
+        alert("Please select both a delivery date and a time window.");
+        return;
+    }
 
     // Check validation
     if (!customerName || !customerPhone || !address || !deliveryDate || !deliveryTime) {

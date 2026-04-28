@@ -183,3 +183,20 @@ input:focus, textarea:focus {
         text-align: center;
     }
 }
+
+/* Adding 'select' to this list ensures it matches the date and text boxes */
+input[type="text"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d1d1;
+    border-radius: 6px;
+    background-color: #fff;
+    appearance: none; /* This removes the default browser arrow for a cleaner look */
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="%238d6e63" d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
