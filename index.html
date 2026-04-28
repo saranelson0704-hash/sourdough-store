@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara's Sourdough | Artisan Bread</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sara's Sourdough</h1>
+        <p>Small-batch, slow-fermented artisan bread in Orlando.</p>
+    </header>
+
+    <main id="store-container">
+        
+        <section class="store-section" id="about-me">
+            <h2>Meet the Baker</h2>
+            <div class="about-content">
+                <p>
+                    Hi, I'm Sara! My journey started in professional kitchens around Orlando, 
+                    where I developed a deep love for the chemistry and craft of baking. 
+                    While I'm currently pursuing a career in electrical engineering, I've never 
+                    lost my passion for the perfect crust and crumb. Every loaf is a blend 
+                    of culinary heart and engineering precision.
+                </p>
+            </div>
+        </section>
+
+        <section class="store-section">
+            <h2>Today's Bake</h2>
+            <div class="product-spotlight">
+                <img src="bread-photo.jpg" alt="Signature Sourdough Loaf" class="bread-img">
+                <div class="product-info">
+                    <h3>Signature Artisan Sourdough</h3>
+                    <p>A 24-hour fermented loaf with a crisp, dark crust and an airy, tangy interior. Made with just flour, water, and sea salt.</p>
+                    <p class="price">$10.00 / loaf</p>
+                    
+                    <div class="quantity-selector">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" value="1" min="1" max="5">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="store-section">
+            <h2>Contact Information</h2>
+            <div class="schedule-block">
+                <label for="customer-name">Full Name:</label>
+                <input type="text" id="customer-name" placeholder="Your Name" required>
+            </div>
+            <div class="schedule-block">
+                <label for="customer-phone">Phone Number:</label>
+                <input type="tel" id="customer-phone" placeholder="(407) 555-0123" required>
+            </div>
+        </section>
+
+        <section class="store-section">
+            <h2>Delivery Details</h2>
+            <div class="schedule-block">
+                <label for="delivery-address">Delivery Address:</label>
+                <input type="text" id="delivery-address" placeholder="123 Thornton Park Way, Orlando, FL" required>
+            </div>
+            <div class="schedule-block">
+                <label for="special-instructions">Special Instructions (Optional):</label>
+                <textarea id="special-instructions" rows="3" placeholder="Gate codes, where to leave the bread, etc."></textarea>
+            </div>
+        </section>
+
+        <section class="store-section">
+            <h2>Schedule Delivery</h2>
+            <div class="schedule-block">
+                <label for="delivery-date">Select Date (Next day or later):</label>
+                <input type="date" id="delivery-date" name="delivery-date" required>
+            </div>
+            <div class="schedule-block">
+                <label for="delivery-time">Select Time (After 12:00 PM):</label>
+                <input type="time" id="delivery-time" name="delivery-time" min="12:00" required>
+            </div>
+        </section>
+
+        <button id="submit-order" onclick="processOrder()">Confirm Order</button>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sara's Sourdough Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
